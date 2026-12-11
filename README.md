@@ -5,6 +5,13 @@
 - 발표 자료: [`docs/team13_presentation.pdf`](docs/team13_presentation.pdf)
 - 분석 노트북: [`notebooks/MetroPT3_analysis.ipynb`](notebooks/MetroPT3_analysis.ipynb) (셀마다 해설이 붙어 있고 실행 결과가 저장되어 있습니다)
 
+## 팀
+
+13조 권우석, 하정연, 전재원, 정재환
+
+- 발표 자료 제작: 정재환
+- 코드 제작과 분석: 권우석, 하정연, 전재원 (이 레포의 분석 노트북은 하정연이 작성)
+
 ## 문제와 데이터
 
 - 데이터: [MetroPT-3](https://archive.ics.uci.edu/dataset/791/metropt+3+dataset), 2020년 2~8월, 1,516,948행, 센서 15개(연속형 7개, 디지털 8개)
