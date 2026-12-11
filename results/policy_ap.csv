@@ -1,0 +1,9 @@
+라벨,모델,피처,static (Feb-Apr),expanding,sliding k=1,sliding k=2,최소~최대 폭
+official,LR,RAW_VIF,0.478,0.576,0.744,0.682,0.266
+relabeled,LR,RAW_VIF,0.752,0.763,0.916,0.722,0.194
+official,LR,CYCLE_S,0.88,0.892,0.696,0.894,0.198
+relabeled,LR,CYCLE_S,0.842,0.842,0.862,0.842,0.02
+official,RF,RAW_VIF,0.57,0.676,0.843,0.794,0.273
+relabeled,RF,RAW_VIF,0.893,0.882,0.844,0.928,0.084
+official,RF,CYCLE_S,0.645,0.689,0.706,0.7,0.061
+relabeled,RF,CYCLE_S,0.716,0.687,0.725,0.703,0.038

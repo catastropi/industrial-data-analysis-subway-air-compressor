@@ -1,0 +1,8 @@
+# 원본 데이터(약 218MB)는 올리지 않는다
+*.csv
+!data/processed/*.csv
+!results/*.csv
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
